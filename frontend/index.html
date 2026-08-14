@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Maker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+        <div class="logo">
+            🤖 AI Resume Maker
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#builder">Create Resume</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">✨ BUILD YOUR FUTURE</p>
+
+            <h1>
+                Create Your
+                <span>Perfect Resume</span>
+                With AI
+            </h1>
+
+            <p>
+                Create professional, ATS-friendly resumes in minutes
+                with the power of Artificial Intelligence.
+            </p>
+
+            <a href="#builder" class="hero-btn">
+                🚀 Create My Resume
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= RESUME BUILDER ================= -->
+
+    <main id="builder" class="builder">
+
+        <!-- ===== FORM ===== -->
+
+        <section class="form-section">
+
+            <h2>📝 Resume Information</h2>
+
+            <p class="section-description">
+                Fill in your details and generate your professional resume.
+            </p>
+
+
+            <!-- PERSONAL INFORMATION -->
+
+            <div class="form-card">
+
+                <h3>👤 Personal Information</h3>
+
+                <div class="input-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="e.g. Rahul Sharma"
+                    >
+
+                </div>
+
+
+                <div class="input-row">
+
+                    <div class="input-group">
+
+                        <label for="email">Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="e.g. rahul@gmail.com"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="phone">Phone</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="e.g. +91 9876543210"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="location">Location</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="e.g. Delhi, India"
+                    >
+
+                </div>
+
+
+                <div class="input-row">
+
+                    <div class="input-group">
+
+                        <label for="linkedin">LinkedIn</label>
+
+                        <input
+                            type="url"
+                            id="linkedin"
+                            placeholder="LinkedIn profile URL"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="github">GitHub</label>
+
+                        <input
+                            type="url"
+                            id="github"
+                            placeholder="GitHub profile URL"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFESSIONAL SUMMARY -->
+
+            <div class="form-card">
+
+                <h3>💡 Professional Summary</h3>
+
+                <div class="input-group">
+
+                    <label for="summary">
+                        Tell us about yourself
+                    </label>
+
+                    <textarea
+                        id="summary"
+                        rows="5"
+                        placeholder="Write a short introduction about yourself..."
+                    ></textarea>
+
+                </div>
+
+                <button type="button" class="ai-btn">
+                    ✨ Generate with AI
+                </button>
+
+            </div>
+
+
+            <!-- EDUCATION -->
+
+            <div class="form-card">
+
+                <h3>🎓 Education</h3>
+
+                <div class="input-group">
+
+                    <label for="college">College / University</label>
+
+                    <input
+                        type="text"
+                        id="college"
+                        placeholder="e.g. Delhi Technical University"
+                    >
+
+                </div>
+
+
+                <div class="input-row">
+
+                    <div class="input-group">
+
+                        <label for="degree">Degree</label>
+
+                        <input
+                            type="text"
+                            id="degree"
+                            placeholder="e.g. B.Tech Computer Science"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="year">Graduation Year</label>
+
+                        <input
+                            type="text"
+                            id="year"
+                            placeholder="e.g. 2028"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="cgpa">CGPA / Percentage</label>
+
+                    <input
+                        type="text"
+                        id="cgpa"
+                        placeholder="e.g. 8.5 CGPA"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- SKILLS -->
+
+            <div class="form-card">
+
+                <h3>🛠️ Skills</h3>
+
+                <div class="input-group">
+
+                    <label for="skills">
+                        Your Skills
+                    </label>
+
+                    <textarea
+                        id="skills"
+                        rows="4"
+                        placeholder="Python, JavaScript, HTML, CSS, React..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- EXPERIENCE -->
+
+            <div class="form-card">
+
+                <h3>💼 Experience</h3>
+
+                <div class="input-group">
+
+                    <label for="company">
+                        Company
+                    </label>
+
+                    <input
+                        type="text"
+                        id="company"
+                        placeholder="Company name"
+                    >
+
+                </div>
+
+
+                <div class="input-row">
+
+                    <div class="input-group">
+
+                        <label for="jobRole">
+                            Job Role
+                        </label>
+
+                        <input
+                            type="text"
+                            id="jobRole"
+                            placeholder="e.g. Software Intern"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="duration">
+                            Duration
+                        </label>
+
+                        <input
+                            type="text"
+                            id="duration"
+                            placeholder="e.g. June 2026 - August 2026"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="experience">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="experience"
+                        rows="5"
+                        placeholder="Describe your responsibilities and achievements..."
+                    ></textarea>
+
+                </div>
+
+
+                <button type="button" class="ai-btn">
+                    ✨ Improve with AI
+                </button>
+
+            </div>
+
+
+            <!-- PROJECTS -->
+
+            <div class="form-card">
+
+                <h3>🚀 Projects</h3>
+
+                <div class="input-group">
+
+                    <label for="projectName">
+                        Project Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="projectName"
+                        placeholder="e.g. AI Resume Maker"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="projectTech">
+                        Technologies
+                    </label>
+
+                    <input
+                        type="text"
+                        id="projectTech"
+                        placeholder="Python, Flask, JavaScript..."
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="projectDescription">
+                        Project Description
+                    </label>
+
+                    <textarea
+                        id="projectDescription"
+                        rows="5"
+                        placeholder="Describe your project..."
+                    ></textarea>
+
+                </div>
+
+
+                <button type="button" class="ai-btn">
+                    ✨ Improve with AI
+                </button>
+
+            </div>
+
+
+            <!-- GENERATE BUTTON -->
+
+            <button
+                type="button"
+                id="generateBtn"
+                class="generate-btn"
+            >
+                ✨ Generate Resume
+            </button>
+
+        </section>
+
+
+        <!-- ===== RESUME PREVIEW ===== -->
+
+        <section class="preview-section">
+
+            <div class="preview-header">
+
+                <div>
+                    <h2>📄 Resume Preview</h2>
+
+                    <p>
+                        Your resume will appear here.
+                    </p>
+                </div>
+
+                <button
+                    type="button"
+                    id="downloadBtn"
+                    class="download-btn"
+                >
+                    ⬇️ Download PDF
+                </button>
+
+            </div>
+
+
+            <!-- RESUME -->
+
+            <div id="resumePreview" class="resume">
+
+                <div class="resume-header">
+
+                    <h1 id="previewName">
+                        Your Name
+                    </h1>
+
+                    <p id="previewContact">
+                        email@example.com • +91 XXXXX XXXXX • Delhi, India
+                    </p>
+
+                </div>
+
+
+                <div class="resume-content">
+
+                    <!-- SUMMARY -->
+
+                    <section class="resume-section">
+
+                        <h2>PROFILE</h2>
+
+                        <p id="previewSummary">
+                            Your professional summary will appear here.
+                        </p>
+
+                    </section>
+
+
+                    <!-- EDUCATION -->
+
+                    <section class="resume-section">
+
+                        <h2>EDUCATION</h2>
+
+                        <div class="resume-item">
+
+                            <h3 id="previewCollege">
+                                College / University
+                            </h3>
+
+                            <p id="previewDegree">
+                                Degree
+                            </p>
+
+                            <p id="previewEducationDetails">
+                                Graduation Year • CGPA
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- SKILLS -->
+
+                    <section class="resume-section">
+
+                        <h2>SKILLS</h2>
+
+                        <p id="previewSkills">
+                            Your skills will appear here.
+                        </p>
+
+                    </section>
+
+
+                    <!-- EXPERIENCE -->
+
+                    <section class="resume-section">
+
+                        <h2>EXPERIENCE</h2>
+
+                        <div class="resume-item">
+
+                            <h3 id="previewJobRole">
+                                Job Role
+                            </h3>
+
+                            <p id="previewCompany">
+                                Company • Duration
+                            </p>
+
+                            <p id="previewExperience">
+                                Your experience description will appear here.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- PROJECT -->
+
+                    <section class="resume-section">
+
+                        <h2>PROJECTS</h2>
+
+                        <div class="resume-item">
+
+                            <h3 id="previewProjectName">
+                                Project Name
+                            </h3>
+
+                            <p id="previewProjectTech">
+                                Technologies
+                            </p>
+
+                            <p id="previewProjectDescription">
+                                Your project description will appear here.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <h2>🤖 About AI Resume Maker</h2>
+
+        <p>
+            AI Resume Maker helps students and professionals create
+            modern, professional and ATS-friendly resumes using
+            Artificial Intelligence.
+        </p>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            Made with ❤️ and AI
+        </p>
+
+        <p>
+            © 2026 AI Resume Maker
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
